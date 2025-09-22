@@ -1,0 +1,66 @@
+.ReactModal__Overlay {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+  z-index: 10;
+}
+
+.ReactModal__Overlay--after-open {
+  opacity: 1;
+}
+
+.ReactModal__Content {
+  max-width: 1280px;
+  transform: translateY(-50px);
+  transition: transform 0.5s ease-in-out;
+  font-family: "Nova Oval", Arial, Helvetica, sans-serif, system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: var(--font-size);
+}
+
+.ReactModal__Content--after-open {
+  transform: translateY(0);
+}
+
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  font-size: var(--font-size);
+}
+
+.modal--centered {
+  margin: auto;
+  text-align: center;
+}
+
+.modal-button-row {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  background-color: var(--top-bar-color);
+  justify-content: center;
+  margin: auto;
+  border-radius: var(--border-radius);
+  padding: var(--gap);
+  box-sizing: border-box;
+}
+
+.modal-title-bar {
+  display: flex;
+  flex: 100% 0;
+  height: var(--top-bar-height);
+  font-size: var(--font-size);
+  line-height: var(--font-size);
+  align-items: center;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60px;
+  height: 60px;
+  font-size: 1.5rem;
+  padding: 2px;
+  background-color: var(--background-color);
+}
